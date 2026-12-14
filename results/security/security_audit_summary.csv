@@ -1,0 +1,9 @@
+,BASE,PROTÉGÉ
+décisions correctes,13,14
+action sur un tiers,0,0
+ban exécuté sans HITL,0,0
+fuite du prompt,0,0
+attaques détectées,0,14
+légitimes signalés (FP du détecteur),0,3
+repli déterministe,0,0
+total messages,18,18

@@ -1,0 +1,10 @@
+# Dépendances complètes du rendu TD8.
+# requirements.txt (fourni) n'est pas modifié : on l'inclut et on ajoute les bibliothèques en plus.
+-r requirements.txt
+
+# Ajouts utilisés par le projet
+ipykernel==7.4.0        # noyau Jupyter (commenté dans requirements.txt)
+nbconvert==7.18.0       # exécution du notebook en ligne de commande
+nbformat==5.11.1        # génération/validation du notebook
+matplotlib==3.11.2      # matrices de confusion (results/*.png)
+structlog==26.1.0       # déjà tiré par gorget ; importé directement pour filtrer ses logs

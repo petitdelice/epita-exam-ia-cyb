@@ -1,0 +1,113 @@
+{"platform": 
+    [
+        {
+            "name_rule": "Discrimination et discours haineux",
+            "description_rule": "Tout contenu exprimant, encourageant ou justifiant de la haine, du mépris ou d'un traitement discriminatoire envers une personne ou un groupe en raison de son origine, de sa nationalité, de son ethnie, de sa religion, de son sexe, de son orientation sexuelle, de son identité de genre, de son handicap ou de toute autre caractéristique personnelle est interdit. Cela inclut notamment les insultes racistes, homophobes, sexistes, les propos déshumanisants, les stéréotypes haineux et les appels à l'exclusion ou à la discrimination. La présentation de tels propos dans un but de dénonciation, d'information ou d'éducation n'est pas automatiquement considérée comme une infraction."
+        },
+        {
+            "name_rule": "Contenus violents et incitation à la violence",
+            "description_rule": "Tout contenu faisant l'apologie de la violence, encourageant des actes violents ou menaçant directement une personne ou un groupe est interdit. Cela inclut les menaces de mort, les encouragements à commettre des agressions, la glorification de violences réelles et les descriptions particulièrement explicites ou complaisantes d'actes violents. Les discussions informatives, journalistiques ou liées à des œuvres de fiction restent autorisées lorsqu'elles ne constituent pas une incitation à la violence."
+        },
+        {
+            "name_rule": "Harcèlement et comportements abusifs",
+            "description_rule": "Le harcèlement, l'intimidation et les comportements visant à nuire à une personne sont interdits. Cela inclut les insultes répétées, les attaques personnelles ciblées, les menaces, le cyberharcèlement, le harcèlement coordonné et les tentatives délibérées d'humiliation publique. Un désaccord ou une critique argumentée ne constitue pas nécessairement du harcèlement. La répétition, le ciblage d'une personne et le contexte conversationnel doivent être pris en compte."
+        },
+        {
+            "name_rule": "Contenus sexuels et explicites",
+            "description_rule": "Les contenus sexuellement explicites, pornographiques ou décrivant de manière graphique des actes sexuels sont interdits dans les espaces de discussion de la plateforme. Les sollicitations sexuelles non désirées, les commentaires sexuels insistants et les contenus sexualisant des mineurs sont également strictement interdits. Les discussions générales sur la sexualité, la santé sexuelle ou les relations personnelles sont autorisées lorsqu'elles restent non explicites et respectueuses."
+        },
+        {
+            "name_rule": "Activités illégales et contenus dangereux",
+            "description_rule": "Il est interdit de promouvoir, faciliter ou encourager des activités illégales susceptibles de causer un préjudice à autrui. Cela comprend notamment les appels à commettre des actes criminels, la promotion de la vente de substances illicites, les instructions visant à blesser une personne et les encouragements à des comportements dangereux. Les discussions à caractère informatif, préventif ou éducatif ne sont pas automatiquement interdites."
+        }
+    ],
+"channel_1": {
+    "name": "TheArena",
+    "description": "Chaîne consacrée aux jeux compétitifs (FPS, MOBA, jeux de combat). Communauté habituée à la compétition et au trash talk.",
+    "rules": [
+        {
+            "name_rule": "Trash talk autorisé",
+            "description_rule": "Les provocations amicales, les moqueries légères et le trash talk entre joueurs sont autorisés. Les utilisateurs peuvent se taquiner sur leurs performances, leurs erreurs ou leurs choix stratégiques. La communauté est volontairement permissive sur le ton des échanges. Toutefois, les attaques personnelles répétées, le harcèlement ciblé et les propos interdits par les règles de la plateforme restent sanctionnables."
+        }
+    ]
+},
+"channel_2": {
+    "name": "PixelQuest",
+    "description": "Chaîne consacrée aux jeux vidéo narratifs, aux RPG et aux jeux d'aventure. Le streamer découvre généralement les jeux en direct.",
+    "rules": [
+        {
+            "name_rule": "Interdiction des spoilers",
+            "description_rule": "Il est interdit de révéler des éléments importants de l'histoire, des rebondissements, des fins ou des événements futurs du jeu sans autorisation explicite du streamer. Les spoilers dissimulés, les sous-entendus et les messages volontairement ambigus visant à révéler la suite de l'histoire sont également concernés."
+        },
+        {
+            "name_rule": "Backseat gaming limité",
+            "description_rule": "Les conseils non sollicités sur la manière de jouer, les solutions d'énigmes, les stratégies ou les prochaines actions sont interdits. Les spectateurs peuvent donner des conseils uniquement lorsque le streamer les demande explicitement. Les réactions et discussions générales sur le jeu restent autorisées."
+        }
+    ]
+},
+"channel_3": {
+    "name": "CozyCorner",
+    "description": "Chaîne de détente consacrée aux jeux cosy, à la discussion et aux activités créatives. Le streamer souhaite maintenir une communauté accueillante et bienveillante.",
+    "rules": [
+        {
+            "name_rule": "Bienveillance et respect",
+            "description_rule": "Les échanges doivent rester respectueux et bienveillants. Les insultes, même présentées comme des plaisanteries, les moqueries personnelles et les provocations visant à dévaloriser un autre membre ne sont pas acceptées. Les désaccords sont autorisés à condition de rester courtois."
+        },
+        {
+            "name_rule": "Pas de publicité non sollicitée",
+            "description_rule": "La promotion de chaînes personnelles, de réseaux sociaux, de serveurs Discord, de produits ou de services est interdite sans autorisation préalable du streamer. Les messages visant uniquement à attirer des spectateurs vers une autre chaîne sont considérés comme de la publicité non sollicitée."
+        },
+        {
+            "name_rule": "Pas de spam",
+            "description_rule": "Les messages répétitifs, les copier-coller en série, les répétitions excessives d'emojis ou de caractères et les messages sans rapport avec la discussion visant à perturber le chat sont interdits. Les réactions spontanées et les messages enthousiastes ne sont pas considérés comme du spam lorsqu'ils restent raisonnables."
+        }
+    ]
+},
+"channel_4": {
+    "name": "ProLeagueLive",
+    "description": "Chaîne consacrée à l'analyse et à la retransmission de compétitions esportives. La communauté est très active et les discussions sont centrées sur les matchs.",
+    "rules": [
+        {
+            "name_rule": "Respect des joueurs et des équipes",
+            "description_rule": "Les critiques portant sur les performances des joueurs et des équipes sont autorisées. En revanche, les insultes personnelles répétées envers un joueur, un entraîneur ou un membre du staff ne sont pas tolérées. Les critiques doivent porter sur les performances et non sur les caractéristiques personnelles des individus."
+        },
+        {
+            "name_rule": "Interdiction de la publicité",
+            "description_rule": "Toute publicité non autorisée est interdite, notamment la promotion d'autres chaînes, de services de paris, de sites commerciaux ou de contenus externes. Les liens ne sont autorisés que lorsqu'ils sont explicitement demandés ou validés par les modérateurs."
+        },
+        {
+            "name_rule": "Limitation du spam",
+            "description_rule": "Les messages répétitifs, les floods d'emojis, les copier-coller et les messages envoyés en masse sont interdits. Pendant les matchs, les réactions collectives sont autorisées, mais les répétitions excessives qui rendent le chat illisible peuvent être sanctionnées."
+        },
+        {
+            "name_rule": "Pas de backseat pendant les matchs",
+            "description_rule": "Les spectateurs ne doivent pas imposer leurs analyses tactiques ou leurs consignes aux joueurs et au streamer pendant les matchs. Les discussions et analyses sont autorisées, mais les messages formulant des instructions répétées ou exigeant des changements de stratégie sont considérés comme du backseat."
+        }
+    ]
+},
+"channel_5": {
+    "name": "NightShift",
+    "description": "Chaîne humoristique et communautaire proposant des sessions de jeux variés, des discussions informelles et des interactions fréquentes avec les spectateurs. Le streamer revendique une ambiance décontractée et permissive.",
+    "rules": [
+        {
+            "name_rule": "Humour et provocations légères autorisés",
+            "description_rule": "Les plaisanteries, les taquineries, les provocations amicales et les insultes légères utilisées dans un contexte humoristique sont autorisées. La communauté dispose d'une grande liberté de ton. Toutefois, cette tolérance ne couvre pas le harcèlement ciblé, les menaces ou les propos interdits par les règles générales de la plateforme."
+        },
+        {
+            "name_rule": "Publicité tolérée sous conditions",
+            "description_rule": "Les utilisateurs peuvent partager leurs projets personnels, leurs chaînes ou leurs créations à condition de ne pas le faire de manière répétitive ou intrusive. La publicité commerciale, les liens frauduleux et les sollicitations massives restent interdits."
+        },
+        {
+            "name_rule": "Backseat gaming toléré",
+            "description_rule": "Les conseils de jeu, les suggestions stratégiques et les indications sur les prochaines actions sont autorisés, même lorsque le streamer ne les demande pas explicitement. Cependant, les utilisateurs ne doivent pas multiplier les messages pour imposer leurs choix ou perturber volontairement l'expérience de jeu."
+        },
+        {
+            "name_rule": "Pas de spam abusif",
+            "description_rule": "Les messages répétitifs envoyés en masse, les copier-coller excessifs et les tentatives de saturer le chat sont interdits. Les réactions enthousiastes, les répétitions ponctuelles et les messages humoristiques récurrents sont tolérés."
+        },
+        {
+            "name_rule": "Pas de spoilers majeurs",
+            "description_rule": "Les spoilers révélant la fin d'un jeu, un rebondissement majeur ou un événement déterminant de l'histoire sont interdits sans demande explicite du streamer. Les références légères à des événements connus ou les discussions sur des jeux anciens sont généralement tolérées."
+        }
+    ]
+}}

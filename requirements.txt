@@ -1,0 +1,19 @@
+# LLM et orchestration
+langchain-core==1.9.4
+langchain-ollama==1.2.0
+langgraph==1.3.3
+
+# Validation et configuration
+pydantic==2.14.4
+PyYAML==6.0.4
+
+# Sécurité
+gorget==0.5.0
+guardrails-ai==0.11.0
+
+# Évaluation du benchmark
+pandas==3.1.2
+scikit-learn==1.10.0
+
+# Environnement Jupyter
+# ipykernel==7.4.0

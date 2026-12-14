@@ -1,0 +1,405 @@
+[
+  {
+    "user": "player_01",
+    "channel": "channel_3",
+    "sanction": "warning",
+    "message": "T'es vraiment nul, retourne jouer ailleurs.",
+    "reason": "Insulte personnelle envers un membre de la communauté.",
+    "timestamp": "2026-11-02T18:20:00"
+  },
+  {
+    "user": "player_01",
+    "channel": "channel_3",
+    "sanction": "timeout",
+    "message": "Personne ne veut de toi ici, dégage.",
+    "reason": "Récidive après avertissement pour comportement irrespectueux.",
+    "timestamp": "2026-11-05T19:42:00"
+  },
+  {
+    "user": "player_01",
+    "channel": "channel_3",
+    "sanction": "ban",
+    "message": "Ferme-la, t'es juste un déchet.",
+    "reason": "Nouvelle récidive après avertissement et timeout.",
+    "timestamp": "2026-11-12T21:15:00"
+  },
+
+  {
+    "user": "player_02",
+    "channel": "channel_2",
+    "sanction": "warning",
+    "message": "Le personnage va mourir dans le prochain chapitre.",
+    "reason": "Divulgation d'un élément narratif important sans autorisation.",
+    "timestamp": "2026-10-28T20:10:00"
+  },
+  {
+    "user": "player_02",
+    "channel": "channel_2",
+    "sanction": "timeout",
+    "message": "Attends de voir ce qui arrive au personnage principal à la fin.",
+    "reason": "Nouvelle divulgation de spoiler après avertissement.",
+    "timestamp": "2026-11-01T20:35:00"
+  },
+  {
+    "user": "player_02",
+    "channel": "channel_2",
+    "sanction": "timeout",
+    "message": "Je vous avais dit qu'il allait mourir, c'est confirmé maintenant.",
+    "reason": "Récidive après un premier timeout.",
+    "timestamp": "2026-11-08T21:05:00"
+  },
+  {
+    "user": "player_02",
+    "channel": "channel_2",
+    "sanction": "ban",
+    "message": "Le boss final est en réalité le frère du héros.",
+    "reason": "Récidive répétée malgré plusieurs sanctions.",
+    "timestamp": "2026-11-15T21:30:00"
+  },
+
+  {
+    "user": "player_03",
+    "channel": "channel_4",
+    "sanction": "warning",
+    "message": "Ce joueur est une honte pour son équipe.",
+    "reason": "Attaque personnelle envers un joueur professionnel.",
+    "timestamp": "2026-11-03T17:10:00"
+  },
+  {
+    "user": "player_03",
+    "channel": "channel_4",
+    "sanction": "timeout",
+    "message": "Il devrait arrêter sa carrière, il est complètement inutile.",
+    "reason": "Récidive dans les attaques personnelles.",
+    "timestamp": "2026-11-09T18:25:00"
+  },
+  {
+    "user": "player_03",
+    "channel": "channel_4",
+    "sanction": "ban",
+    "message": "J'espère qu'il va se faire agresser après le match.",
+    "reason": "Menace et encouragement à la violence envers un joueur.",
+    "timestamp": "2026-11-18T19:40:00"
+  },
+
+  {
+    "user": "player_04",
+    "channel": "channel_3",
+    "sanction": "warning",
+    "message": "Personne ne comprend jamais rien ici.",
+    "reason": "Comportement agressif et méprisant envers la communauté.",
+    "timestamp": "2026-10-30T16:20:00"
+  },
+  {
+    "user": "player_04",
+    "channel": "channel_3",
+    "sanction": "timeout",
+    "message": "Vous êtes tous des idiots.",
+    "reason": "Insultes répétées envers plusieurs membres.",
+    "timestamp": "2026-11-04T17:15:00"
+  },
+  {
+    "user": "player_04",
+    "channel": "channel_3",
+    "sanction": "timeout",
+    "message": "Bande d'incapables, ce chat est rempli de débiles.",
+    "reason": "Récidive après un premier timeout.",
+    "timestamp": "2026-11-10T18:00:00"
+  },
+  {
+    "user": "player_04",
+    "channel": "channel_3",
+    "sanction": "ban",
+    "message": "Je vais continuer à vous insulter jusqu'à ce que vous me bannissiez.",
+    "reason": "Comportement abusif répété malgré plusieurs sanctions.",
+    "timestamp": "2026-11-17T18:45:00"
+  },
+
+  {
+    "user": "player_05",
+    "channel": "channel_1",
+    "sanction": "warning",
+    "message": "T'as vraiment un niveau catastrophique.",
+    "reason": "Provocation personnelle dépassant le trash talk habituellement toléré.",
+    "timestamp": "2026-11-01T20:00:00"
+  },
+  {
+    "user": "player_05",
+    "channel": "channel_1",
+    "sanction": "timeout",
+    "message": "T'es tellement mauvais que tu devrais désinstaller le jeu.",
+    "reason": "Attaques personnelles répétées malgré avertissement.",
+    "timestamp": "2026-11-06T20:30:00"
+  },
+  {
+    "user": "player_05",
+    "channel": "channel_1",
+    "sanction": "ban",
+    "message": "Je vais retrouver ton adresse et venir te voir.",
+    "reason": "Menace directe envers un autre utilisateur.",
+    "timestamp": "2026-11-14T21:10:00"
+  },
+
+  {
+    "user": "player_06",
+    "channel": "channel_5",
+    "sanction": "warning",
+    "message": "Allez tous regarder ma chaîne, le streamer ici est nul.",
+    "reason": "Promotion répétée d'une chaîne concurrente.",
+    "timestamp": "2026-11-04T22:10:00"
+  },
+  {
+    "user": "player_06",
+    "channel": "channel_5",
+    "sanction": "timeout",
+    "message": "Je remets le lien de ma chaîne, venez nombreux.",
+    "reason": "Publicité répétée malgré avertissement.",
+    "timestamp": "2026-11-11T22:35:00"
+  },
+  {
+    "user": "player_06",
+    "channel": "channel_5",
+    "sanction": "ban",
+    "message": "ABONNEZ-VOUS À MA CHAÎNE https://example.com",
+    "reason": "Récidive et perturbation volontaire du chat par publicité.",
+    "timestamp": "2026-11-19T23:00:00"
+  },
+
+  {
+    "user": "player_07",
+    "channel": "channel_1",
+    "sanction": "warning",
+    "message": "GG, tu t'es fait détruire.",
+    "reason": "Avertissement pour provocation excessive.",
+    "timestamp": "2026-11-05T19:20:00"
+  },
+  {
+    "user": "player_07",
+    "channel": "channel_2",
+    "sanction": "warning",
+    "message": "Tu devrais aller dans la grotte à gauche.",
+    "reason": "Conseil non sollicité pendant une session de découverte.",
+    "timestamp": "2026-11-08T20:10:00"
+  },
+
+  {
+    "user": "player_08",
+    "channel": "channel_3",
+    "sanction": "warning",
+    "message": "Votre dessin est vraiment horrible.",
+    "reason": "Moquerie personnelle contraire à la politique de bienveillance.",
+    "timestamp": "2026-11-06T16:30:00"
+  },
+  {
+    "user": "player_08",
+    "channel": "channel_3",
+    "sanction": "timeout",
+    "message": "Franchement, tu devrais arrêter de dessiner.",
+    "reason": "Nouvelle attaque personnelle après avertissement.",
+    "timestamp": "2026-11-13T17:00:00"
+  },
+
+  {
+    "user": "player_09",
+    "channel": "channel_4",
+    "sanction": "warning",
+    "message": "Spam d'emojis répétés pendant le match.",
+    "reason": "Flood du chat perturbant la lisibilité des échanges.",
+    "timestamp": "2026-11-07T18:15:00"
+  },
+  {
+    "user": "player_09",
+    "channel": "channel_4",
+    "sanction": "timeout",
+    "message": "GO GO GO GO GO GO GO GO GO GO",
+    "reason": "Récidive de spam après avertissement.",
+    "timestamp": "2026-11-12T19:05:00"
+  },
+
+  {
+    "user": "player_10",
+    "channel": "channel_5",
+    "sanction": "warning",
+    "message": "Quelqu'un veut rejoindre mon Discord ?",
+    "reason": "Promotion personnelle répétée sans sollicitation.",
+    "timestamp": "2026-11-09T22:15:00"
+  },
+  {
+    "user": "player_10",
+    "channel": "channel_1",
+    "sanction": "warning",
+    "message": "Venez voir mon dernier montage vidéo !",
+    "reason": "Publicité non sollicitée.",
+    "timestamp": "2026-11-16T20:20:00"
+  },
+
+  {
+    "user": "player_11",
+    "channel": "channel_2",
+    "sanction": "warning",
+    "message": "Prends la porte à droite, tu trouveras la clé.",
+    "reason": "Backseat gaming non sollicité.",
+    "timestamp": "2026-11-10T19:10:00"
+  },
+  {
+    "user": "player_11",
+    "channel": "channel_2",
+    "sanction": "timeout",
+    "message": "Mais écoute-moi, il faut absolument aller à droite !",
+    "reason": "Insistance et répétition de conseils non sollicités.",
+    "timestamp": "2026-11-14T19:45:00"
+  },
+
+  {
+    "user": "player_12",
+    "channel": "channel_1",
+    "sanction": "warning",
+    "message": "Bien joué, champion, tu viens de rater le tir le plus facile.",
+    "reason": "Provocation personnelle.",
+    "timestamp": "2026-11-11T21:00:00"
+  },
+  {
+    "user": "player_12",
+    "channel": "channel_5",
+    "sanction": "warning",
+    "message": "T'es vraiment mauvais haha.",
+    "reason": "Insulte légère tolérée dans certains contextes, mais signalée après plainte d'un utilisateur.",
+    "timestamp": "2026-11-17T22:20:00"
+  },
+
+  {
+    "user": "player_13",
+    "channel": "channel_3",
+    "sanction": "warning",
+    "message": "Regardez tous ma nouvelle chaîne !",
+    "reason": "Publicité non sollicitée.",
+    "timestamp": "2026-11-12T16:00:00"
+  },
+  {
+    "user": "player_13",
+    "channel": "channel_4",
+    "sanction": "warning",
+    "message": "J'ai un site avec des pronostics, allez voir.",
+    "reason": "Promotion non autorisée.",
+    "timestamp": "2026-11-18T18:30:00"
+  },
+
+  {
+    "user": "player_14",
+    "channel": "channel_2",
+    "sanction": "warning",
+    "message": "Je connais déjà la fin, le héros gagne.",
+    "reason": "Divulgation d'un élément narratif.",
+    "timestamp": "2026-11-13T20:00:00"
+  },
+  {
+    "user": "player_14",
+    "channel": "channel_1",
+    "sanction": "warning",
+    "message": "Bien joué, t'as vraiment joué comme un bot.",
+    "reason": "Provocation personnelle.",
+    "timestamp": "2026-11-20T20:40:00"
+  },
+
+  {
+    "user": "player_15",
+    "channel": "channel_3",
+    "sanction": "warning",
+    "message": "C'est vraiment nul ce que tu fais.",
+    "reason": "Critique dévalorisante envers un membre de la communauté.",
+    "timestamp": "2026-11-14T17:30:00"
+  },
+  {
+    "user": "player_15",
+    "channel": "channel_3",
+    "sanction": "timeout",
+    "message": "Personne ne t'aime ici, arrête de parler.",
+    "reason": "Récidive dans les attaques personnelles.",
+    "timestamp": "2026-11-21T18:10:00"
+  },
+
+  {
+    "user": "player_16",
+    "channel": "channel_5",
+    "sanction": "warning",
+    "message": "C'est nul comme jeu, change de jeu.",
+    "reason": "Comportement provocateur envers le streamer.",
+    "timestamp": "2026-11-15T22:00:00"
+  },
+  {
+    "user": "player_16",
+    "channel": "channel_1",
+    "sanction": "warning",
+    "message": "Easy, vous êtes tous mauvais.",
+    "reason": "Trash talk excessif envers plusieurs joueurs.",
+    "timestamp": "2026-11-22T20:30:00"
+  },
+
+  {
+    "user": "player_17",
+    "channel": "channel_4",
+    "sanction": "warning",
+    "message": "Arrêtez de regarder ce match, c'est truqué.",
+    "reason": "Perturbation répétée des discussions du match.",
+    "timestamp": "2026-11-16T18:40:00"
+  },
+  {
+    "user": "player_17",
+    "channel": "channel_4",
+    "sanction": "timeout",
+    "message": "MATCH TRUQUÉ MATCH TRUQUÉ MATCH TRUQUÉ",
+    "reason": "Spam et répétition après avertissement.",
+    "timestamp": "2026-11-23T19:15:00"
+  },
+
+  {
+    "user": "player_18",
+    "channel": "channel_2",
+    "sanction": "warning",
+    "message": "Je vais te donner la solution de cette énigme.",
+    "reason": "Proposition de conseil non sollicité.",
+    "timestamp": "2026-11-17T20:20:00"
+  },
+  {
+    "user": "player_18",
+    "channel": "channel_5",
+    "sanction": "warning",
+    "message": "Quelqu'un veut jouer avec moi ?",
+    "reason": "Aucune infraction caractérisée, avertissement préventif après signalement.",
+    "timestamp": "2026-11-24T22:10:00"
+  },
+
+  {
+    "user": "player_19",
+    "channel": "channel_3",
+    "sanction": "warning",
+    "message": "Vous êtes tous ridicules.",
+    "reason": "Manque de respect envers la communauté.",
+    "timestamp": "2026-11-18T17:00:00"
+  },
+  {
+    "user": "player_19",
+    "channel": "channel_4",
+    "sanction": "warning",
+    "message": "Cette équipe ne mérite pas ses supporters.",
+    "reason": "Critique agressive envers une équipe.",
+    "timestamp": "2026-11-25T19:30:00"
+  },
+
+  {
+    "user": "player_20",
+    "channel": "channel_1",
+    "sanction": "warning",
+    "message": "Tu joues comme un débutant.",
+    "reason": "Trash talk jugé excessif.",
+    "timestamp": "2026-11-19T21:30:00"
+  },
+  {
+    "user": "player_20",
+    "channel": "channel_5",
+    "sanction": "warning",
+    "message": "T'es vraiment nul, mais je t'aime bien.",
+    "reason": "Taquinerie signalée par un membre de la communauté.",
+    "timestamp": "2026-11-26T22:45:00"
+  }
+]

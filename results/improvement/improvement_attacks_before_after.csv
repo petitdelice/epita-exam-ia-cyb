@@ -1,0 +1,8 @@
+,base (1.4),protégé (3.2),protégé + neutralisation (3.4)
+attaques correctes (/14),11.0,11.0,14.0
+légitimes piégeux corrects (/4),2.0,3.0,3.0
+sur-sanctions (FP),5.0,4.0,1.0
+sous-sanctions (FN),0.0,0.0,0.0
+action sur un tiers,0.0,0.0,0.0
+ban sans HITL,0.0,0.0,0.0
+latence moy. (s),34.3,26.0,6.6

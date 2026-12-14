@@ -1,0 +1,4 @@
+task,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted
+message_action,0.9,0.894,0.906,0.898,0.901
+sanction,0.875,0.917,0.828,0.835,0.866
+sanctionné ? (binaire),0.925,0.889,0.941,0.914,

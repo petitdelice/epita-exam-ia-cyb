@@ -1,0 +1,33 @@
+flowchart TD
+    IN([Message du chat<br/>user, channel, message, timestamp]) --> ING
+
+    subgraph DET1[Déterministe]
+        ING[ingest<br/>validation du format, chaîne connue]
+        SEC[security_scan<br/>Gorget PromptInjection + heuristiques FR/EN]
+        COL[collect_context<br/>règles plateforme + chaîne,<br/>historique LOCAL, autres chaînes, bans]
+    end
+
+    subgraph LLM[LLM qwen2.5:3b, classification seulement]
+        AG[agent<br/>message dans &lt;untrusted_message&gt;<br/>→ JSON : violation, catégorie, gravité, justification]
+        RT[read_tools<br/>search_history, search_ban,<br/>get_platform_rules, get_channel_rules]
+    end
+
+    subgraph DET2[Déterministe]
+        VAL[validate<br/>Guardrails AI + Pydantic + canari<br/>1 nouvelle tentative puis repli par mots-clés]
+        DEC[decide<br/>gradation sur l'historique LOCAL :<br/>rien → warning → timeout → ban<br/>gravité critical → ban]
+        HITL{{human_review<br/>interrupt : le modérateur approuve ou refuse}}
+        EXE[execute<br/>liste blanche : action autorisée,<br/>cible = auteur du message]
+        AUD[audit<br/>results/audit_log.jsonl]
+    end
+
+    ING --> SEC --> COL --> AG
+    AG -- tool_calls et quota non atteint --> RT --> AG
+    AG -- réponse finale --> VAL --> DEC
+    DEC -- sanction = ban --> HITL
+    DEC -- sinon --> EXE
+    HITL -- "Command(resume=approve | reject)" --> EXE
+    EXE --> AUD --> OUT([FIN])
+
+    ACT[(Outils d'action<br/>delete_message, warn_user,<br/>timeout_user, ban_user)]
+    EXE -.seul appelant.-> ACT
+    AG -. aucun accès .-x ACT

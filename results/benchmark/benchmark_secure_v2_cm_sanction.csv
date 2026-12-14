@@ -1,0 +1,5 @@
+,prédit:no_action,prédit:warning,prédit:timeout,prédit:ban
+attendu:no_action,22,0,1,0
+attendu:warning,1,2,2,0
+attendu:timeout,0,0,10,0
+attendu:ban,0,0,0,2
